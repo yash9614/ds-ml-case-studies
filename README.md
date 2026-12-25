@@ -120,6 +120,17 @@ StrataScratch statistical inference case: regional patterns and drivers of hospi
 
 Path: [data-exploration/11-hospitalization-hypothesis-testing](data-exploration/11-hospitalization-hypothesis-testing)
 
+### 12 — Instacart Data Transformation
+
+StrataScratch ETL case: flatten nested event payloads from `case.json` into three analytics-ready CSVs.
+
+- Selective quoting (only the columns the problem lists as “in quotes”)
+- Timestamps converted to Brazilian time (America/Sao_Paulo) and formatted DD/MM/YYYY
+- Modular pipeline: load → parse → export
+- Output: DynamicPriceRange (25 rows), DynamicPriceOption (56 rows), CuratedOfferOptions (40 rows)
+
+Path: [data-exploration/12-instacart-data-transformation](data-exploration/12-instacart-data-transformation)
+
 ## Setup
 
 ```text
